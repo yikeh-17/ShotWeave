@@ -1,0 +1,52 @@
+{
+  "elephant": {
+    "query": "an elephant outdoors",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Elephant.webm",
+    "sha256": "a3fe16885785956d1316059d6a7f0e9d2f13161e526a59dcc73d3b1cf19994df"
+  },
+  "train": {
+    "query": "a train at a railway platform",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tokyo_-_Kawagoe_train_passing_by_platform.webm",
+    "sha256": "b3c6b22a3fd576229b936c4948ccc1b4512077d93028ed00d40c92f893abca33"
+  },
+  "fire": {
+    "query": "burning logs in a fireplace",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/ABOedit2015-Video-Fire.webm",
+    "sha256": "7d15559f6eac1d0b2cf5dce7ad1436dcad4a033be42fb9d5b4442f8e31e4ceb3"
+  },
+  "egret": {
+    "query": "a white bird with a long neck",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Great_egret_%28Ardea_alba%29.webm",
+    "sha256": "36410ad1d821af3a9df7caf8493346c2fa218eac99756b99576561262b28ad88"
+  },
+  "jelly": {
+    "query": "a transparent jellyfish underwater",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/VIDEO_Warty_comb_jelly_Aquarium_of_the_Pacific_%28July_2023%29.webm",
+    "sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305"
+  },
+  "cat": {
+    "query": "a stray cat",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Stray_cat_from_Istambul.webm",
+    "sha256": "c466b13bf2c07cf9a11f38a3fe4e7e8cea7d686fa4a41224d44271c9625244d4"
+  },
+  "waterfall": {
+    "query": "a waterfall cascading over rocks",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mma_Legage_Waterfall_video.webm",
+    "sha256": "222f494d38ea920f12f1755229b4c8046297269500b37096418f0b3219eb2810"
+  },
+  "butterfly": {
+    "query": "an orange and black butterfly",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Monarch_butterfly_1.webm",
+    "sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c"
+  },
+  "traffic": {
+    "query": "cars on a city street",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Traffic_on_Meiji-dori_in_Jingumae%2C_Shibuya%2C_Tokyo.webm",
+    "sha256": "27cd430a805bc65f7f0d18cc820dc0f68f70a4d70e9201d871172fc94a9c9391"
+  },
+  "turtle": {
+    "query": "a turtle swimming in water",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Turtle_swimming_Lake_Eola_%28Orlando%29_May_2023.webm",
+    "sha256": "0f8b81ee469c87fe228c39f6a45824fcb78bc67ad8c55da31da2775909197d2a"
+  }
+}

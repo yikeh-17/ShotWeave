@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShotWeave · Video search</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><svg viewBox="0 0 36 32" width="34" aria-hidden="true"><path fill="currentColor" d="M0 27 11 5h7L7 27zm11 0L22 5h7L18 27zm11 0 9-18 4 7-6 11z"/></svg>ShotWeave</div>
+  <span class="status"><i></i> On device</span>
+  <button class="primary" id="upload">＋ Add video</button>
+  <input hidden id="file" type="file" accept="video/mp4">
+</div></header>
+<main class="wrap">
+  <form id="search">
+    <div class="modes">
+      <button type="button" id="shots" aria-pressed="true">Scenes</button>
+      <button type="button" id="objects" aria-pressed="false">Objects &amp; behavior</button>
+      <span id="summary"></span>
+    </div>
+    <div class="bar">
+      <label class="prompt"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" id="q" aria-label="First scene" placeholder="Describe a scene in English" maxlength="400"></label>
+      <button type="button" id="order" aria-pressed="false">＋ Then</button>
+      <input hidden id="then" aria-label="Next scene" placeholder="Describe the next shot" maxlength="400">
+      <button class="primary" type="submit">Search <span>↵</span></button>
+    </div>
+    <div class="filters">
+      <select id="video" aria-label="Video source"><option value="">All videos</option></select>
+      <select id="motion" aria-label="Minimum visual change"><option value="0">Any activity</option><option value=".025">Change ≥ 2.5%</option><option value=".06">Change ≥ 6%</option></select>
+      <select hidden id="label" aria-label="Object class"></select>
+      <select hidden id="kind" aria-label="Behavior">
+        <option value="visible">Full track</option>
+        <option value="center">In center third</option>
+        <option value="visit">Enter then exit center</option>
+        <option value="right">Cross right →</option>
+        <option value="left">Cross left ←</option>
+        <option value="still">Still in frame</option>
+        <option value="stable">Low motion · 1 s</option>
+        <option value="wide">Low motion · wider</option>
+        <option value="strict">Low motion · strict</option>
+      </select>
+      <select hidden id="min_confidence" aria-label="Track confidence"><option value="">All tracks</option><option value=".5">Mean score ≥ 0.5</option></select>
+      <label hidden id="minimum">Min duration <input id="seconds" type="number" min="0" step="any" placeholder="0s" aria-label="Minimum duration"></label>
+      <label>Time <input id="start" type="number" min="0" step="any" placeholder="0s" aria-label="From second"> – <input id="end" type="number" min="0" step="any" placeholder="End" aria-label="To second"></label>
+      <button type="button" id="clearFilters">Reset</button>
+    </div>
+  </form>
+  <div role="status" id="message"></div>
+  <section hidden id="empty">
+    <div class="mark">▷</div><h1>Find the moment you remember.</h1>
+    <p>Index a video, then describe a scene, a sequence or an object.</p>
+    <button class="primary" id="first">Choose a video</button>
+    <p>H.264 MP4 · Up to 512 MiB and 30 minutes · Stored locally</p>
+  </section>
+  <section hidden id="workspace">
+    <article>
+      <div class="heading"><h2 id="name"></h2><button id="remove">Remove</button></div>
+      <div class="player"><video controls muted playsinline id="player"></video><canvas id="overlay" aria-hidden="true"></canvas></div>
+      <div class="tools">
+        <button id="play" class="play">▶ Play match</button><strong id="range"></strong>
+        <a id="export" download>↓ Save MP4</a>
+      </div>
+      <div id="evidence" hidden>
+        <div class="heading"><h3 id="identity"></h3><button id="similar">Find similar ↗</button></div>
+        <div id="events"></div>
+      </div>
+      <div class="timeline">
+        <div class="heading"><h3>Shot timeline</h3><small id="stats"></small></div>
+        <div id="track"></div>
+        <div class="axis"><span>00:00</span><span>Height shows visual change</span><span id="duration"></span></div>
+      </div>
+    </article>
+    <aside>
+      <div class="heading"><h2 id="title">Matches</h2><small id="count"></small></div>
+      <div id="results"></div>
+      <p class="note">Scores show similarity, not probability. Exports are silent.</p>
+    </aside>
+  </section>
+</main>
+</body></html>

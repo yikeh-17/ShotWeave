@@ -1,0 +1,404 @@
+{
+  "system": "Darwin",
+  "os_version": "26.5.2",
+  "arch": "arm64",
+  "python": "3.12.14",
+  "model": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "packages": {
+    "av": "17.1.0",
+    "pillow": "12.3.0",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "results": {
+    "uniform": {
+      "encoded": 342,
+      "probes": 342,
+      "shots": 45,
+      "vector_bytes": 92160,
+      "mean_iou": 0.45539525980580897,
+      "recall3": 0.4666666666666667,
+      "per_query": {
+        "elephant": [
+          0.3704,
+          1
+        ],
+        "train": [
+          0.75,
+          1
+        ],
+        "fire": [
+          0.4898,
+          1
+        ],
+        "egret": [
+          0.3103,
+          0
+        ],
+        "jelly": [
+          0.5854,
+          3
+        ],
+        "cat": [
+          0.2407,
+          1
+        ],
+        "waterfall": [
+          0.42,
+          1
+        ],
+        "butterfly": [
+          0.6111,
+          1
+        ],
+        "traffic": [
+          0.5455,
+          3
+        ],
+        "turtle": [
+          0.2308,
+          2
+        ]
+      },
+      "blind": {
+        "hits": 5,
+        "total": 27,
+        "matches": [
+          "turtle>traffic",
+          "butterfly>waterfall",
+          "cat>jelly",
+          "fire>train",
+          "turtle>cat"
+        ]
+      },
+      "ordered": {
+        "hits": 6,
+        "total": 27,
+        "matches": [
+          "traffic>turtle",
+          "turtle>traffic",
+          "butterfly>waterfall",
+          "cat>jelly",
+          "fire>train",
+          "turtle>cat"
+        ]
+      },
+      "times": [
+        4.7105,
+        4.6428,
+        4.7474
+      ],
+      "median": 4.7105
+    },
+    "dense": {
+      "encoded": 342,
+      "probes": 342,
+      "shots": 33,
+      "vector_bytes": 67584,
+      "mean_iou": 0.885568394024276,
+      "recall3": 0.9,
+      "per_query": {
+        "elephant": [
+          0.9524,
+          3
+        ],
+        "train": [
+          0.9259,
+          3
+        ],
+        "fire": [
+          0.963,
+          3
+        ],
+        "egret": [
+          0.9333,
+          3
+        ],
+        "jelly": [
+          0.9583,
+          3
+        ],
+        "cat": [
+          0.9375,
+          3
+        ],
+        "waterfall": [
+          0.4902,
+          1
+        ],
+        "butterfly": [
+          0.8571,
+          3
+        ],
+        "traffic": [
+          0.9556,
+          3
+        ],
+        "turtle": [
+          0.8824,
+          2
+        ]
+      },
+      "blind": {
+        "hits": 14,
+        "total": 27,
+        "matches": [
+          "elephant>train",
+          "train>fire",
+          "fire>egret",
+          "egret>jelly",
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "ordered": {
+        "hits": 21,
+        "total": 27,
+        "matches": [
+          "elephant>train",
+          "train>fire",
+          "fire>egret",
+          "egret>jelly",
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "traffic>butterfly",
+          "waterfall>cat",
+          "cat>jelly",
+          "jelly>egret",
+          "egret>fire",
+          "fire>train",
+          "train>elephant",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "times": [
+        4.7675,
+        4.6586,
+        4.8164
+      ],
+      "median": 4.7675
+    },
+    "sparse": {
+      "encoded": 57,
+      "probes": 342,
+      "shots": 33,
+      "vector_bytes": 67584,
+      "mean_iou": 0.8887105660689758,
+      "recall3": 0.8666666666666667,
+      "per_query": {
+        "elephant": [
+          0.96,
+          3
+        ],
+        "train": [
+          0.913,
+          3
+        ],
+        "fire": [
+          0.9608,
+          3
+        ],
+        "egret": [
+          0.9333,
+          3
+        ],
+        "jelly": [
+          0.9583,
+          3
+        ],
+        "cat": [
+          0.9556,
+          3
+        ],
+        "waterfall": [
+          0.383,
+          0
+        ],
+        "butterfly": [
+          0.9444,
+          3
+        ],
+        "traffic": [
+          0.9556,
+          3
+        ],
+        "turtle": [
+          0.9231,
+          2
+        ]
+      },
+      "blind": {
+        "hits": 14,
+        "total": 27,
+        "matches": [
+          "train>fire",
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "jelly>egret",
+          "egret>fire",
+          "train>elephant",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "ordered": {
+        "hits": 21,
+        "total": 27,
+        "matches": [
+          "elephant>train",
+          "train>fire",
+          "fire>egret",
+          "egret>jelly",
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "traffic>butterfly",
+          "waterfall>cat",
+          "cat>jelly",
+          "jelly>egret",
+          "egret>fire",
+          "fire>train",
+          "train>elephant",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "times": [
+        2.0523,
+        2.0352,
+        2.0603
+      ],
+      "median": 2.0523
+    },
+    "adaptive": {
+      "encoded": 98,
+      "probes": 342,
+      "shots": 33,
+      "vector_bytes": 67584,
+      "mean_iou": 0.8843632341825617,
+      "recall3": 0.8666666666666667,
+      "per_query": {
+        "elephant": [
+          0.96,
+          3
+        ],
+        "train": [
+          0.9259,
+          3
+        ],
+        "fire": [
+          0.9608,
+          3
+        ],
+        "egret": [
+          0.9333,
+          3
+        ],
+        "jelly": [
+          0.9583,
+          3
+        ],
+        "cat": [
+          0.9556,
+          3
+        ],
+        "waterfall": [
+          0.3673,
+          0
+        ],
+        "butterfly": [
+          0.9444,
+          3
+        ],
+        "traffic": [
+          0.9556,
+          3
+        ],
+        "turtle": [
+          0.8824,
+          2
+        ]
+      },
+      "blind": {
+        "hits": 14,
+        "total": 27,
+        "matches": [
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "jelly>egret",
+          "egret>fire",
+          "fire>train",
+          "train>elephant",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "ordered": {
+        "hits": 21,
+        "total": 27,
+        "matches": [
+          "elephant>train",
+          "train>fire",
+          "fire>egret",
+          "egret>jelly",
+          "jelly>cat",
+          "butterfly>traffic",
+          "traffic>turtle",
+          "traffic>butterfly",
+          "waterfall>cat",
+          "cat>jelly",
+          "jelly>egret",
+          "egret>fire",
+          "fire>train",
+          "train>elephant",
+          "fire>turtle",
+          "turtle>cat",
+          "cat>train",
+          "traffic>egret",
+          "egret>butterfly",
+          "butterfly>elephant",
+          "elephant>jelly"
+        ]
+      },
+      "times": [
+        2.424,
+        2.4163,
+        2.4074
+      ],
+      "median": 2.4163
+    }
+  }
+}

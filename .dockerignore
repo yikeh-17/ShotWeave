@@ -1,0 +1,9 @@
+**
+!pyproject.toml
+!uv.lock
+!shotweave/
+!shotweave/*.py
+!shotweave/static/
+!shotweave/static/*.css
+!shotweave/static/*.html
+!shotweave/static/*.js

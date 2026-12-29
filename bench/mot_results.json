@@ -1,0 +1,156 @@
+{
+  "sequences": 21,
+  "crop_minus_scene_bootstrap_95": [
+    0.0013326354631983035,
+    0.1070343107888439
+  ],
+  "source_frames": 8008,
+  "appearance": {
+    "queries": 261,
+    "random_expected_hits": 23,
+    "scene_hits": 42.0,
+    "crop_hits": 87.0
+  },
+  "probes": 4009,
+  "tracks": 868,
+  "reference_tracks": 708,
+  "wall_seconds": 136.2,
+  "python": "3.12.14",
+  "arch": "arm64",
+  "system": "Darwin",
+  "os_version": "26.5.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "opencv-python": "5.1.0.95",
+    "trackers": "2.7.1",
+    "supervision": "0.34.2",
+    "scipy": "1.18.1",
+    "onnxruntime": "1.32.0",
+    "Pillow": "12.3.0"
+  },
+  "metrics": {
+    "high_only": {
+      "predicted": 11723,
+      "reference": 17042,
+      "matched": 8359,
+      "precision": 0.7130427365008957,
+      "recall": 0.4904940734655557,
+      "f1": 0.5811924213453851
+    },
+    "two_stage": {
+      "predicted": 14093,
+      "reference": 17042,
+      "matched": 8801,
+      "precision": 0.6244944298587951,
+      "recall": 0.5164299964792864,
+      "f1": 0.5653444676409186
+    },
+    "supported": {
+      "predicted": 13085,
+      "reference": 17042,
+      "matched": 8701,
+      "precision": 0.6649598777225831,
+      "recall": 0.510562140593827,
+      "f1": 0.5776214027284495
+    },
+    "center": {
+      "predicted": 394,
+      "reference": 398,
+      "matched": 196,
+      "precision": 0.49746192893401014,
+      "recall": 0.49246231155778897,
+      "f1": 0.494949494949495
+    },
+    "right": {
+      "predicted": 39,
+      "reference": 55,
+      "matched": 32,
+      "precision": 0.8205128205128205,
+      "recall": 0.5818181818181818,
+      "f1": 0.6808510638297872
+    },
+    "left": {
+      "predicted": 43,
+      "reference": 51,
+      "matched": 28,
+      "precision": 0.6511627906976745,
+      "recall": 0.5490196078431373,
+      "f1": 0.5957446808510638
+    },
+    "still": {
+      "predicted": 447,
+      "reference": 591,
+      "matched": 176,
+      "precision": 0.39373601789709173,
+      "recall": 0.29780033840947545,
+      "f1": 0.33911368015414256
+    }
+  },
+  "retrieval": {
+    "scene": {
+      "mAP": 0.3090092837495472,
+      "classes": {
+        "car": {
+          "queries": 20,
+          "AP": 0.4178772688809385
+        },
+        "person": {
+          "queries": 15,
+          "AP": 0.16385197024102546
+        }
+      }
+    },
+    "single_crop": {
+      "mAP": 0.3427264640212668,
+      "classes": {
+        "car": {
+          "queries": 20,
+          "AP": 0.4299949301937837
+        },
+        "person": {
+          "queries": 15,
+          "AP": 0.22636850912457743
+        }
+      }
+    },
+    "three_crops": {
+      "mAP": 0.3621245991551763,
+      "classes": {
+        "car": {
+          "queries": 20,
+          "AP": 0.45764483405574463
+        },
+        "person": {
+          "queries": 15,
+          "AP": 0.2347642859544185
+        }
+      }
+    },
+    "detector_class": {
+      "mAP": 0.4950740782853852,
+      "classes": {
+        "car": {
+          "queries": 20,
+          "AP": 0.5880791573152822
+        },
+        "person": {
+          "queries": 15,
+          "AP": 0.3710673062455225
+        }
+      }
+    },
+    "filtered_crop": {
+      "mAP": 0.38484446694466706,
+      "classes": {
+        "car": {
+          "queries": 20,
+          "AP": 0.45785965682695834
+        },
+        "person": {
+          "queries": 15,
+          "AP": 0.28749088043494536
+        }
+      }
+    }
+  }
+}
